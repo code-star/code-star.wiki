@@ -1,1 +1,1 @@
-we use Slack
+we use Slack, please check Slack and mail daily
